@@ -40,7 +40,7 @@
   var ua = navigator.userAgent || '';
   var os = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(ua) ? 'android' : 'desktop';
   root.setAttribute('data-os', os);
-  if (os === 'ios') $('#dockBtn').href = 'https://testflight.apple.com/join/EJnFbWZ6';
+  if (os === 'ios') $('#dockBtn').href = 'https://apps.apple.com/app/kompsatos/id6788629033';
   if (os === 'android') $('#dockBtn').href = 'https://www.kompsatos.com/android/';
 
   /* ---------- hero demo: save a set, rest, next set ---------- */
