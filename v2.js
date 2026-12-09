@@ -43,6 +43,26 @@
   if (os === 'ios') $('#dockBtn').href = 'https://apps.apple.com/app/kompsatos/id6788629033';
   if (os === 'android') $('#dockBtn').href = 'https://www.kompsatos.com/android/';
 
+  /* ---------- App Store campaign: which post or bio brought this visit ----------
+     kompsatos.com/?ct=tiktok_bio → every App Store button carries pt + ct, so
+     App Store Connect → Analytics → Campaigns counts the downloads per source.
+     No cookie, no tracker: the tag lives in this tab only (sessionStorage). */
+  (function () {
+    var CT_OK = /^[A-Za-z0-9_-]{1,30}$/;
+    var ct = null;
+    try { ct = new URLSearchParams(location.search).get('ct'); } catch (e) {}
+    if (ct && CT_OK.test(ct)) {
+      try { sessionStorage.setItem('kCt', ct); } catch (e) {}
+    } else {
+      ct = null;
+      try { ct = sessionStorage.getItem('kCt'); } catch (e) {}
+      if (!ct || !CT_OK.test(ct)) ct = 'site';
+    }
+    var store = 'https://apps.apple.com/app/kompsatos/id6788629033';
+    var tagged = store + '?pt=129137585&ct=' + encodeURIComponent(ct) + '&mt=8';
+    $$('a[href="' + store + '"]').forEach(function (a) { a.href = tagged; });
+  })();
+
   /* ---------- hero demo: save a set, rest, next set ---------- */
   (function () {
     if (!$('#demo')) return;
