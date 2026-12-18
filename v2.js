@@ -41,7 +41,7 @@
   var os = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(ua) ? 'android' : 'desktop';
   root.setAttribute('data-os', os);
   if (os === 'ios') $('#dockBtn').href = 'https://apps.apple.com/app/kompsatos/id6788629033';
-  if (os === 'android') $('#dockBtn').href = 'https://www.kompsatos.com/android/';
+  if (os === 'android') $('#dockBtn').href = 'https://play.google.com/store/apps/details?id=com.dimitrislazaridis.coachapp';
 
   /* ---------- App Store campaign: which post or bio brought this visit ----------
      kompsatos.com/?ct=tiktok_bio → every App Store button carries pt + ct, so
