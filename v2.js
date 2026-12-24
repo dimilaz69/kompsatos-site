@@ -72,7 +72,7 @@
     function clock(s) {
       var txt = Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
       clocks.forEach(function (c) { c.textContent = txt; });
-      rings.forEach(function (r) { r.style.strokeDashoffset = (C * (1 - s / 90)).toFixed(2); });
+      rings.forEach(function (r) { r.style.strokeDashoffset = (C * (1 - s / 180)).toFixed(2); });
     }
     function hr(v) { hrs.forEach(function (h) { h.textContent = v; }); }
     function labels() {
@@ -81,16 +81,16 @@
       $('#wSet').textContent = t('demo.wSet', { n: set });
     }
     onLang.push(labels);
-    function ready() { demo.classList.remove('resting'); $('#dReps').textContent = '8'; $('#wReps').textContent = '8'; hr(128 + set * 2); clock(90); labels(); }
+    function ready() { demo.classList.remove('resting'); $('#dReps').textContent = '8'; $('#wReps').textContent = '8'; hr(128 + set * 2); clock(180); labels(); }
     function tap(el, ms) { el.classList.add('tap'); setTimeout(function () { el.classList.remove('tap'); }, ms || 220); }
     var steps = [
       [900, function () { tap($('#dPlus')); $('#dReps').textContent = '9'; $('#wReps').textContent = '9'; }],
       [900, function () { tap($('#dSave'), 260); }],
-      [300, function () { var f = $('#dFlash'); f.classList.remove('on'); void f.offsetWidth; f.classList.add('on'); demo.classList.add('resting'); hr(146); clock(90); }],
-      [1000, function () { clock(89); hr(143); }],
-      [1000, function () { clock(88); hr(139); }],
-      [1000, function () { clock(87); hr(136); }],
-      /* the middle of the rest is skipped: nobody watches ninety seconds */
+      [300, function () { var f = $('#dFlash'); f.classList.remove('on'); void f.offsetWidth; f.classList.add('on'); demo.classList.add('resting'); hr(146); clock(180); }],
+      [1000, function () { clock(179); hr(143); }],
+      [1000, function () { clock(178); hr(139); }],
+      [1000, function () { clock(177); hr(136); }],
+      /* the middle of the rest is skipped: nobody watches three minutes */
       [700, function () { rings.forEach(function (r) { r.style.transitionDuration = '.6s'; }); clock(3); hr(118); }],
       [1000, function () { rings.forEach(function (r) { r.style.transitionDuration = ''; }); clock(2); }],
       [1000, function () { clock(1); hr(117); }],
