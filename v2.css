@@ -358,3 +358,7 @@ footer.site .mail { user-select: all; color: var(--bone); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* January 2027 challenge: one line on the home page, shown until 4 January */
+.ch-strip { display: block; background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: 15px; line-height: 1.35; text-align: center; padding: 10px 20px; }
+.ch-strip[hidden] { display: none; }
