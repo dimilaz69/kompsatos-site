@@ -333,7 +333,7 @@ footer.site .mail { user-select: all; color: var(--bone); }
 @media (max-width: 374px) { nav a.guides { display: none; } }
 @media (min-width: 860px) {
   section { padding-block: 96px; }
-  .hero { grid-template-columns: 1.05fr .95fr; align-items: center; gap: 40px; padding-block: 56px 80px; }
+  .hero { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: 40px; padding-block: 56px 80px; }
   .hero .sub { font-size: 21px; }
   .stage { font-size: 17px; }
   .watch { top: auto; bottom: 3.2em; }
@@ -354,6 +354,11 @@ footer.site .mail { user-select: all; color: var(--bone); }
   .bar-sticky { top: calc(120px + env(safe-area-inset-top, 0px)); background: none; }
   .dock { display: none; }
   footer.site { padding-bottom: 48px; }
+}
+@media (min-width: 860px) and (max-width: 1099px) {
+  .hero { gap: 28px; }
+  .hero h1 { font-size: 7.4vw; }
+  .stage { font-size: 13.5px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
