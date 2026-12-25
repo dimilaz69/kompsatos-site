@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kompsatos for Android — on Google Play</title>
+  <title>Kompsatos for Android, on Google Play</title>
   <meta name="description" content="Kompsatos, the training app built by a physiotherapist who lifts, is on Google Play. Free, no ads.">
   <link rel="canonical" href="https://www.kompsatos.com/android/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kompsatos">
-  <meta property="og:title" content="Kompsatos for Android — on Google Play">
+  <meta property="og:title" content="Kompsatos for Android, on Google Play">
   <meta property="og:description" content="Kompsatos is on Google Play. Free, no ads.">
   <meta property="og:url" content="https://www.kompsatos.com/android/">
   <meta property="og:image" content="https://www.kompsatos.com/og.png">
@@ -62,8 +62,8 @@
   <div class="eyebrow" data-l="el">ANDROID</div>
   <h1 data-l="en">Kompsatos is on Google Play.</h1>
   <h1 data-l="el">Το Kompsatos είναι στο Google Play.</h1>
-  <p class="sub" data-l="en">A training app built by a physiotherapist who lifts. Some of its numbers come from studies, some from coaching practice. Free, no ads.</p>
-  <p class="sub" data-l="el">Εφαρμογή προπόνησης από φυσικοθεραπευτή που προπονείται. Κάποιοι αριθμοί της βγαίνουν από μελέτες, κάποιοι από την προπονητική πράξη. Δωρεάν, χωρίς διαφημίσεις.</p>
+  <p class="sub" data-l="en">Say how many days you can train and get a gym program. Log your sets and see how much to lift next time. Free, no ads.</p>
+  <p class="sub" data-l="el">Λες πόσες μέρες μπορείς και παίρνεις πρόγραμμα γυμναστηρίου. Γράφεις τα σετ σου και βλέπεις πόσα κιλά να βάλεις την επόμενη φορά. Δωρεάν, χωρίς διαφημίσεις.</p>
   <div class="card">
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.dimitrislazaridis.coachapp"><span data-l="en">Get it on Google Play</span><span data-l="el">Κατέβασέ το από το Google Play</span></a>
     <p class="note" data-l="en">Were you in the Android beta? You already have the app. Updates keep coming through Google Play as before.</p>
@@ -76,7 +76,7 @@
 (function(){
   var h=document.documentElement, q=new URLSearchParams(location.search).get('lang');
   var l=(q==='el'||q==='en')?q:((navigator.language||'').toLowerCase().indexOf('el')===0?'el':'en');
-  function set(x){h.lang=x;document.title=x==='el'?'Kompsatos για Android — στο Google Play':'Kompsatos for Android — on Google Play';
+  function set(x){h.lang=x;document.title=x==='el'?'Kompsatos για Android, στο Google Play':'Kompsatos for Android, on Google Play';
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===x)});}
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-set'))})});
   set(l);
