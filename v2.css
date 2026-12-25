@@ -330,7 +330,7 @@ footer.site .mail { user-select: all; color: var(--bone); }
   .bar-sticky svg { width: 104px; margin: 0 auto; }
   .journey { gap: 22px; }
 }
-@media (max-width: 359px) { nav a.guides { display: none; } }
+@media (max-width: 374px) { nav a.guides { display: none; } }
 @media (min-width: 860px) {
   section { padding-block: 96px; }
   .hero { grid-template-columns: 1.05fr .95fr; align-items: center; gap: 40px; padding-block: 56px 80px; }
@@ -364,9 +364,9 @@ footer.site .mail { user-select: all; color: var(--bone); }
 .ch-strip { display: block; background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: 15px; line-height: 1.35; text-align: center; padding: 10px 20px; }
 .ch-strip[hidden] { display: none; }
 
-/* where are you starting from: four guides, right under the hero */
+/* where are you starting from: the guides, right under the hero */
 #where { padding-block: 36px 40px; }
-.start { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.start { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .start a { display: block; text-decoration: none; height: 100%; padding: 15px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
 .start a:hover { border-color: var(--accent); text-decoration: none; }
 .start strong { display: block; color: var(--text); font-size: 17px; }
