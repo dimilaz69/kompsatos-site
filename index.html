@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <script>try{var l=localStorage.getItem('kLang');if(!l&&(navigator.language||'').toLowerCase().indexOf('el')===0)location.replace('el/'+location.hash)}catch(e){}</script>
   <title>Kompsatos: gym program and workout log for iPhone and Android</title>
-  <meta name="description" content="Say how many days you can train and get a strength program for them. Log your sets and see what to lift next time. Free on iPhone and Android, made by a physiotherapist who lifts.">
+  <meta name="description" content="Say how many days you can train and get a gym program. Log your sets and see how much to lift next time. Free on iPhone and Android.">
   <link rel="canonical" href="https://www.kompsatos.com/">
   <link rel="alternate" hreflang="en" href="https://www.kompsatos.com/">
   <link rel="alternate" hreflang="el" href="https://www.kompsatos.com/el/">
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="el_GR">
   <meta property="og:title" content="Kompsatos: gym program and workout log for iPhone and Android">
-  <meta property="og:description" content="Say how many days you can train and get a strength program for them. Log your sets and see what to lift next time. Free on iPhone and Android, made by a physiotherapist who lifts.">
+  <meta property="og:description" content="Say how many days you can train and get a gym program. Log your sets and see how much to lift next time. Free on iPhone and Android.">
   <meta property="og:url" content="https://www.kompsatos.com/">
   <meta property="og:image" content="https://www.kompsatos.com/og.png">
   <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Your program, done every week. Kompsatos.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kompsatos: gym program and workout log for iPhone and Android">
-  <meta name="twitter:description" content="Say how many days you can train and get a strength program for them. Log your sets and see what to lift next time. Free on iPhone and Android, made by a physiotherapist who lifts.">
+  <meta name="twitter:description" content="Say how many days you can train and get a gym program. Log your sets and see how much to lift next time. Free on iPhone and Android.">
   <meta name="twitter:image" content="https://www.kompsatos.com/og.png">
   <meta name="theme-color" content="#101214">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -83,7 +83,7 @@
    "url": "https://www.kompsatos.com/",
    "applicationCategory": "HealthApplication",
    "operatingSystem": "iOS, Android, watchOS",
-   "description": "Say how many days you can train and get a strength program for them. Log your sets and see what to lift next time. Free on iPhone and Android, made by a physiotherapist who lifts.",
+   "description": "Say how many days you can train and get a gym program. Log your sets and see how much to lift next time. Free on iPhone and Android.",
    "inLanguage": [
     "en",
     "el"
@@ -104,10 +104,34 @@
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "I have never been to a gym. Is it for me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It asks how many days you can train, what equipment you have and whether you are new. If you are, it gives you fewer sets, and it tells you which exercise to do each time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I have my own program. Can I use it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mostly. You choose how to split your days, then change the exercises and the number of sets, and pick your days. The target reps are set by the app. You log the reps you did."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I have years of workouts in another app. Do I lose them?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not if you use Hevy or Strong. Export a CSV file there and bring it in from Settings, “Import from Hevy or Strong”. Your sets with reps come over. Warm-up, timed and cardio sets do not."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Is Kompsatos free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. The coach is free, always: logging, plans, load suggestions, records, guidance, export of your data and the rest timer on your Lock Screen. A paid Pro tier is planned for later, for extras such as full chart history, the Apple Watch app, widgets and themes, at a planned €3.99 a month or €29.99 a year. Until Pro launches, the extras that are already in the app are open to everyone. Prices may change before then."
+      "text": "Yes. These are free, always: your program, logging, weight suggestions, records, guidance, export of your data, the rest timer on your Lock Screen and the Apple Watch app. A paid Pro tier is planned for later, for extras such as full chart history, widgets and themes, at a planned €3.99 a month or €29.99 a year. Until Pro launches, the extras that are already in the app are open to everyone. Prices may change before then."
      }
     },
     {
@@ -141,6 +165,14 @@
       "@type": "Answer",
       "text": "As a physiotherapist, I put training research and coaching practice into the app: how many sets, how much weight, how much rest, which mistakes to avoid. If you have a question about the theory behind a rule, write to me. Pain or an injury needs an in-person assessment by a doctor or a physiotherapist."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "I was in the beta. What do I get?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Founding Athletes. The beta is closed. Testers who stayed active for 4 weeks or more keep their 12 months of Pro free when it launches, and a title that can never be bought."
+     }
     }
    ]
   }
@@ -161,7 +193,7 @@
     <nav aria-label="Sections">
       <a href="#features" data-i18n="nav.features">The app</a>
       <a href="#watch" data-i18n="nav.watch">Watch</a>
-      <a href="#evidence" data-i18n="nav.evidence">Evidence</a>
+      <a href="evidence.html" data-i18n="nav.evidence">Evidence</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
       <a class="lang" id="langBtn" href="el/" hreflang="el" aria-label="Ελληνικά"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="lg" data-l="en">EN</span><span class="lg" data-l="el">ΕΛ</span></a>
       <a class="get" href="#get" data-i18n="nav.get">Get the app</a>
@@ -171,19 +203,19 @@
 
 <main id="main">
   <div id="viewHome">
-  <a class="ch-strip" id="chStrip" href="challenge.html" hidden>January challenge: four weeks on your own plan. Join by 4 January</a>
-  <script>(function(){var d=new Date();if(d<new Date(2027,0,5))document.getElementById('chStrip').hidden=false})()</script>
+  <a class="ch-strip" id="chStrip" href="challenge.html" hidden>January challenge: 4 weeks on your own program. Join by 4 January</a>
+  <script>(function(){var d=new Date(),s=document.getElementById('chStrip');if(d>=new Date(2027,0,19))return;if(d>=new Date(2027,0,12))s.textContent='January challenge: 2 weeks still count. Join by 18 January';else if(d>=new Date(2027,0,5))s.textContent='January challenge: 3 weeks still count. Join by 11 January';s.hidden=false})()</script>
   <div class="wrap" id="top">
     <div class="hero">
       <div>
         <div class="eyebrow" data-i18n="hero.eyebrow">Free on the App Store and Google Play</div>
-        <h1 data-i18n="hero.h1">Your program, <em>done every week.</em></h1>
-        <p class="sub" data-i18n="hero.sub">A training app designed by a physiotherapist who lifts. Your program, your next weight, your week. Missed one? Go on with the next.</p>
+        <h1 data-i18n="hero.h1">A gym program <em>for the days you have.</em></h1>
+        <p class="sub" data-i18n="hero.sub">Say how many days you can train and what equipment you have, and get your exercises, sets and reps. Log what you did and see how much to lift next time.</p>
         <div class="cta-row">
           <a class="btn ios" href="https://apps.apple.com/app/kompsatos/id6788629033" data-i18n="cta.ios">On the App Store</a>
           <a class="btn ghost android" href="https://play.google.com/store/apps/details?id=com.dimitrislazaridis.coachapp" data-i18n="cta.android">On Google Play</a>
         </div>
-        <p class="fine top" data-i18n="hero.fine">Free, no ads. On iPhone from the App Store, on Android from Google Play.</p>
+        <p class="fine top" data-i18n="hero.fine">No ads. No account needed.</p>
       </div>
       <div>
         <div class="stage">
@@ -223,8 +255,8 @@
             </div>
           </div>
         </div>
-        <p class="demo-cap" data-i18n="demo.caption">A set, the rest, the next set. Tap Save set to try it.</p>
-        <p class="fine under" style="text-align:center" data-i18n="hero.fine">Free, no ads. On iPhone from the App Store, on Android from Google Play.</p>
+        <p class="demo-cap" data-i18n="demo.caption">This is how you log a set. Tap Save set to try it.</p>
+        <p class="fine under" style="text-align:center" data-i18n="hero.fine">No ads. No account needed.</p>
       </div>
     </div>
   </div>
@@ -232,12 +264,24 @@
   <div class="band">
     <div class="wrap">
       <ul class="trust">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="trust.1">Designed by a physiotherapist</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="trust.1">Designed by a physiotherapist who lifts</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="trust.2">Sources you can open and read</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="trust.3">Free. No ads, no tracking</span></li>
       </ul>
     </div>
   </div>
+
+  <section id="where">
+    <div class="wrap">
+      <h2>Where are you starting from?</h2>
+      <ul class="start">
+        <li><a href="beginner-gym-program.html"><strong>I have never been</strong><span>A 3-day program with every exercise.</span></a></li>
+        <li><a href="after-a-break.html"><strong>I am coming back after a while</strong><span>See how much weight to start with.</span></a></li>
+        <li><a href="when-to-add-weight.html"><strong>I already train</strong><span>When to add weight, and how much.</span></a></li>
+        <li><a href="for-a-friend.html"><strong>A friend asked me</strong><span>Send them a simple program.</span></a></li>
+      </ul>
+    </div>
+  </section>
 
   <div class="band pillar">
     <div class="wrap"><p data-i18n="pillar.text">Training is a long journey. It takes organisation, dedication and persistence: in your plan, your food and your sleep. <strong>You don't compare yourself with anyone. Only with who you were yesterday.</strong></p></div>
@@ -246,9 +290,9 @@
   <section id="features">
     <div class="wrap">
       <div class="eyebrow" data-i18n="feat.eyebrow">What it does</div>
-      <h2 data-i18n="feat.h2">Know what to do. Log it. See where you stand.</h2>
+      <h2 data-i18n="feat.h2">Know what to do. Log it. See if you are improving.</h2>
       <div class="tabs" role="tablist" id="tabs">
-        <button type="button" role="tab" id="tab1" aria-controls="panel" aria-selected="true" data-i18n="feat.tab1">Your plan</button>
+        <button type="button" role="tab" id="tab1" aria-controls="panel" aria-selected="true" data-i18n="feat.tab1">Your program</button>
         <button type="button" role="tab" id="tab2" aria-controls="panel" aria-selected="false" tabindex="-1" data-i18n="feat.tab2">In the gym</button>
         <button type="button" role="tab" id="tab3" aria-controls="panel" aria-selected="false" tabindex="-1" data-i18n="feat.tab3">Your progress</button>
       </div>
@@ -257,13 +301,12 @@
         <div class="copy">
           <h3 id="fH" data-i18n="feat.1.h">You know what to do every day</h3>
           <ul>
-            <li id="fA" data-i18n="feat.1.a">Your days, your exercises, your sets. If you are new, you start with fewer.</li>
-            <li id="fB" data-i18n="feat.1.b">Heavy lifts come first. When you train four or more days a week, the app aims for 24 sets or fewer in a session, warm-up and abs sets not counted.</li>
+            <li id="fA" data-i18n="feat.1.a">You see today's exercises, how many sets and how many reps. If you are new, you start with fewer sets.</li>
+            <li id="fB" data-i18n="feat.1.b">The big lifts come first, while you are fresh. Don't like something? Change the exercises, sets and days.</li>
             <li id="fC" data-i18n="feat.1.c">Each day shows about how long the workout will take, with rests and warm-up included.</li>
           </ul>
         </div>
       </div>
-      <p style="margin:26px 0 0"><a class="btn ghost" href="beginner-gym-program.html">New to the gym? A free 3-day program →</a></p>
     </div>
   </section>
 
@@ -285,10 +328,10 @@
         <ul class="wlist" id="wlist">
           <li class="on" data-i18n="watch.1"><strong>Sets.</strong> Weight and reps come filled in, based on last time. Turn the Crown, tap Log set.</li>
           <li data-i18n="watch.2"><strong>Rest.</strong> The ring counts down and shows how much is left.</li>
-          <li data-i18n="watch.3"><strong>Cardio.</strong> Time against your target, and your heart rate against its zone.</li>
+          <li data-i18n="watch.3"><strong>Cardio.</strong> See how much of your target is done and whether your heart rate is in its zone.</li>
           <li data-i18n="watch.4"><strong>Finish.</strong> The watch keeps recording until you save the workout on your iPhone.</li>
         </ul>
-        <p class="fine" style="margin:16px 0 0" data-i18n="watch.fine">Phone out of reach? Sets are kept on the watch and delivered when it is back. Save the workout after they arrive. Apple Watch is free until Pro launches.</p>
+        <p class="fine" style="margin:16px 0 0" data-i18n="watch.fine">Phone out of reach? Your sets stay on the watch and move to the phone when it is close again. Let them arrive first, then save the workout. The Apple Watch app is free, and it stays free.</p>
       </div>
     </div>
   </section>
@@ -303,48 +346,23 @@
           <svg viewBox="0 0 100 64"><rect x="2" y="28.5" width="96" height="7" rx="3.5" fill="#E9E7E2"/><rect class="pl on" x="9" y="11" width="11" height="42" rx="4.5" fill="#E9E7E2"/><rect class="pl on" x="21" y="2" width="11" height="60" rx="4.5" fill="#E9E7E2"/><rect class="pl on" x="56" y="2" width="11" height="60" rx="4.5" fill="#E9E7E2"/><rect class="pl on" x="68" y="8" width="11" height="48" rx="4.5" fill="#E9E7E2"/><rect class="pl on" x="80" y="14" width="11" height="36" rx="4.5" fill="#32DBB8"/></svg>
         </div>
         <ol class="miles">
-          <li class="on"><span class="w" data-i18n="jr.1.w">Day 1</span><span class="t" data-i18n="jr.1.t">Your first log is your starting point, not a record.</span></li>
+          <li class="on"><span class="w" data-i18n="jr.1.w">Day 1</span><span class="t" data-i18n="jr.1.t">You do the first workout and log your weights. You build from there.</span></li>
           <li class="on"><span class="w" data-i18n="jr.2.w">Every session</span><span class="t" data-i18n="jr.2.t">Your next weights come from what you did, not from a template.</span></li>
           <li class="on"><span class="w" data-i18n="jr.3.w">Every week</span><span class="t" data-i18n="jr.3.t">A weekly review sums up what you did against your plan.</span></li>
-          <li class="on"><span class="w" data-i18n="jr.4.w">Month after month</span><span class="t" data-i18n="jr.4.t">Levels and titles come from your workouts and achievements. Sets beyond your plan earn nothing more.</span></li>
-          <li class="on"><span class="w" data-i18n="jr.5.w">A year in</span><span class="t" data-i18n="jr.5.t">Charts of your lifts and a body outline drawn from your own measurements. The only comparison is with you.</span></li>
+          <li class="on"><span class="w" data-i18n="jr.4.w">Month after month</span><span class="t" data-i18n="jr.4.t">You go up levels and earn titles from your workouts and achievements.</span></li>
+          <li class="on"><span class="w" data-i18n="jr.5.w">A year in</span><span class="t" data-i18n="jr.5.t">You see your record in each lift and how it is moving lately, and how your body has changed, in an outline drawn from your own measurements.</span></li>
         </ol>
       </div>
     </div>
   </section>
 
   <section id="evidence">
-    <div class="wrap">
-      <div class="eyebrow" data-i18n="dose.eyebrow">Try it</div>
-      <h2 data-i18n="dose.h2">How many sets a week?</h2>
-      <p class="lead" data-i18n="dose.lead">More weekly sets build more muscle, but each step costs more than the last. Drag to see what 67 studies found.</p>
-      <div class="dose">
-        <div class="dose-grid">
-          <div>
-            <div class="dose-read">
-              <div class="num" id="doseNum">12</div>
-              <div class="unit" data-i18n="dose.unit">sets / week</div>
-              <div class="dose-tier" aria-live="polite"><b class="name" id="doseName"></b><span id="doseText"></span></div>
-            </div>
-            <label for="doseRange" data-i18n="dose.label">Weekly sets for one muscle</label>
-            <input type="range" id="doseRange" min="0" max="45" step="1" value="12">
-          </div>
-          <div>
-            <svg id="doseSvg" viewBox="0 0 640 310" role="img" aria-labelledby="doseName doseText"></svg>
-          </div>
-        </div>
-        <p class="dose-app" data-i18n="dose.app">Kompsatos picks the weekly sets for each muscle from research and coaching practice, and fewer when you are new.</p>
-        <details class="note"><summary data-i18n="note.sum">How to read these numbers</summary><p class="fine" data-i18n="dose.note">Averages across studies; people differ. A set that trains a muscle indirectly counts as half. One detectable step is a 2.05% gain in muscle size, the smallest effect the analysis could tell apart. The curve joins the tier limits of Table 3. Few studies go above about 25 sets, so estimates there are less certain.</p></details>
-        <p class="fine dose-note"><cite><span data-i18n="dose.cite">Pelland JC et al. Sports Med 2026;56(2):481–505. Meta-regression, 67 studies, 2,058 participants.</span> <a href="https://doi.org/10.1007/s40279-025-02344-w">doi:10.1007/s40279-025-02344-w</a></cite></p>
-      </div>
-
-      <p style="margin:26px 0 0"><a class="btn ghost" href="evidence.html" data-i18n="r.more">All the sources, and a strength check →</a></p>
-    </div>
+    <div class="wrap"><p class="lead">Want to see where the sets and weights come from? <a href="evidence.html">Our sources, and a strength check →</a></p></div>
   </section>
 
   <section id="founder">
     <div class="wrap">
-      <div class="eyebrow" data-i18n="fo.eyebrow">Built in public</div>
+      <div class="eyebrow" data-i18n="fo.eyebrow">Who makes it</div>
       <h2 data-i18n="fo.h2">Hi, I'm Dimitris.</h2>
       <p class="byline" data-i18n="fo.by">Dimitris Lazaridis · Physiotherapist · Heraklion, Crete</p>
       <p class="lead" data-i18n="fo.p">I'm a physiotherapist and I train. I built Kompsatos to fix the mistakes I and the athletes around me made for years. I share every step of the build, the research I use, and my own training with the app. The name comes from the Kompsatos, a river in Thrace, northern Greece.</p>
@@ -358,16 +376,19 @@
 
   <section id="faq">
     <div class="wrap">
-      <h2 data-i18n="pr.h2">The coach is free. Always.</h2>
-      <p class="lead" data-i18n="pr.p">Training guidance should never sit behind a paywall. No ads, ever, and your data is never sold.</p>
-      <p class="found" data-i18n="pr.found"><strong>Founding Athletes.</strong> The beta is closed. Testers who stayed active for 4 weeks or more keep their 12 months of Pro free when it launches, and a title that can never be bought.</p>
+      <h2 data-i18n="pr.h2">Your program and your log are free. Always.</h2>
+      <p class="lead" data-i18n="pr.p">So are the weight suggestions, records, guidance, export of your data and the rest timer: free, always. Training guidance should never sit behind a paywall. No ads, ever, and your data is never sold.</p>
       <div class="faq">
-        <h2 style="margin-top:30px" data-i18n="faq.h2">Questions people ask.</h2>
-        <details><summary data-i18n="faq.1.q">Is Kompsatos free?</summary><p data-i18n="faq.1.a">Yes. The coach is free, always: logging, plans, load suggestions, records, guidance, export of your data and the rest timer on your Lock Screen. A paid Pro tier is planned for later, for extras such as full chart history, the Apple Watch app, widgets and themes, at a planned €3.99 a month or €29.99 a year. Until Pro launches, the extras that are already in the app are open to everyone. Prices may change before then.</p></details>
+        <h2 style="margin-top:30px" data-i18n="faq.h2">Common questions</h2>
+        <details><summary>I have never been to a gym. Is it for me?</summary><p>Yes. It asks how many days you can train, what equipment you have and whether you are new. If you are, it gives you fewer sets, and it tells you which exercise to do each time.</p></details>
+        <details><summary>I have my own program. Can I use it?</summary><p>Mostly. You choose how to split your days, then change the exercises and the number of sets, and pick your days. The target reps are set by the app. You log the reps you did.</p></details>
+        <details><summary>I have years of workouts in another app. Do I lose them?</summary><p>Not if you use Hevy or Strong. Export a CSV file there and bring it in from Settings, “Import from Hevy or Strong”. Your sets with reps come over. Warm-up, timed and cardio sets do not.</p></details>
+        <details><summary data-i18n="faq.1.q">Is Kompsatos free?</summary><p data-i18n="faq.1.a">Yes. These are free, always: your program, logging, weight suggestions, records, guidance, export of your data, the rest timer on your Lock Screen and the Apple Watch app. A paid Pro tier is planned for later, for extras such as full chart history, widgets and themes, at a planned €3.99 a month or €29.99 a year. Until Pro launches, the extras that are already in the app are open to everyone. Prices may change before then.</p></details>
         <details><summary data-i18n="faq.2.q">How do I get it?</summary><p data-i18n="faq.2.a">On iPhone, from the <a href="https://apps.apple.com/app/kompsatos/id6788629033">App Store</a>: search for Kompsatos or tap the button above. On Android, from <a href="https://play.google.com/store/apps/details?id=com.dimitrislazaridis.coachapp">Google Play</a>.</p></details>
         <details><summary data-i18n="faq.3.q">Do I need an account, and where does my data go?</summary><p data-i18n="faq.3.a">No account is needed. As a guest, what you log stays on your phone, unless you share or export it yourself. With an account, and only with your explicit consent, your training and your settings are backed up to a database in Frankfurt, Germany, so you can restore them on another phone. No ads, no analytics, and your data is never sold. Details in the <a href="privacy.html">privacy policy</a>.</p></details>
         <details><summary data-i18n="faq.4.q">Does it work without an Apple Watch?</summary><p data-i18n="faq.4.a">Yes. Everything works on the phone alone, on iPhone and on Android. The watch is an extra for logging from your wrist.</p></details>
         <details><summary data-i18n="faq.5.q">How does a physiotherapist help?</summary><p data-i18n="faq.5.a">As a physiotherapist, I put training research and coaching practice into the app: how many sets, how much weight, how much rest, which mistakes to avoid. If you have a question about the theory behind a rule, <a href="mailto:hello@kompsatos.com">write to me</a>. Pain or an injury needs an in-person assessment by a doctor or a physiotherapist.</p></details>
+        <details><summary>I was in the beta. What do I get?</summary><p><strong>Founding Athletes.</strong> The beta is closed. Testers who stayed active for 4 weeks or more keep their 12 months of Pro free when it launches, and a title that can never be bought.</p></details>
       </div>
     </div>
   </section>
@@ -389,7 +410,8 @@
 
 <footer class="site">
   <div class="wrap">
-    <div><a href="privacy.html" data-i18n="ft.privacy">Privacy</a><a href="terms.html" data-i18n="ft.terms">Terms</a><a href="support.html" data-i18n="ft.support">Support</a><a href="evidence.html">Sources</a><a href="when-to-add-weight.html">When to add weight</a><a href="beginner-gym-program.html">Beginner program</a><a href="mailto:hello@kompsatos.com">hello@kompsatos.com</a></div>
+    <div><a href="beginner-gym-program.html">Beginner program</a><a href="after-a-break.html">Back after a break</a><a href="when-to-add-weight.html">When to add weight</a><a href="for-a-friend.html">For a friend</a></div>
+    <div><a href="privacy.html" data-i18n="ft.privacy">Privacy</a><a href="terms.html" data-i18n="ft.terms">Terms</a><a href="support.html" data-i18n="ft.support">Support</a><a href="evidence.html">Sources</a><a href="mailto:hello@kompsatos.com">hello@kompsatos.com</a></div>
     <div><a href="https://www.instagram.com/kompsatosapp" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@kompsatos" rel="noopener">TikTok</a><a href="https://www.youtube.com/@kompsatosapp" rel="noopener">YouTube</a></div>
     <div data-i18n="ft.legal">© 2026 Kompsatos · Training information, not medical advice.</div>
   </div>
@@ -400,7 +422,7 @@
   <a class="btn" id="dockBtn" href="#get" data-i18n="bar.cta">Get the app</a>
 </div>
 
-<script>window.K={"fixed":true,"lang":"en","str":{"cta.ios.short":{"en":"App Store"},"cta.android.short":{"en":"Google Play"},"demo.last":{"en":"Last time, set {n}: 80 kg × 8 · RIR 2"},"demo.save":{"en":"Save set {n} / 3"},"demo.wSet":{"en":"Set {n} of 3"},"feat.eyebrow":{"en":"What it does"},"feat.h2":{"en":"Know what to do. Log it. See where you stand."},"feat.tab1":{"en":"Your plan"},"feat.tab2":{"en":"In the gym"},"feat.tab3":{"en":"Your progress"},"feat.1.h":{"en":"You know what to do every day"},"feat.1.a":{"en":"Your days, your exercises, your sets. If you are new, you start with fewer."},"feat.1.b":{"en":"Heavy lifts come first. When you train four or more days a week, the app aims for 24 sets or fewer in a session, warm-up and abs sets not counted."},"feat.1.c":{"en":"Each day shows about how long the workout will take, with rests and warm-up included."},"feat.2.h":{"en":"Made for the gym floor"},"feat.2.a":{"en":"The app suggests how much weight to use next, from your own recent workouts. On machines and cables, note which one you used and the numbers come from that one, because the same number can feel different on another."},"feat.2.b":{"en":"The rest timer runs on your Lock Screen (iOS 16.2 or later) and in the Dynamic Island on iPhones that have it. On Android it runs in a notification, if you allow notifications."},"feat.2.c":{"en":"For barbell lifts it shows which plates go on each side. It suggests warm-up sets for your first big lift, keeps a note on any set, and lets you undo a deleted set."},"feat.3.h":{"en":"Records that are real"},"feat.3.a":{"en":"Your first log of an exercise is your starting point, not a record. Records count for each exercise, and for each machine you note."},"feat.3.b":{"en":"172 achievements and 100 levels. You get points for your workouts. Extra sets beyond your plan give none."},"feat.3.c":{"en":"Sleep, body weight and waist next to your training. Export your workouts, measurements and records to CSV, JSON or PDF, free."},"feat.1.alt":{"en":"Program screen: the active program with its training days, muscles per day and how long each day takes"},"feat.2.alt":{"en":"Set logging screen for the bench press: last session, today's suggested load and reps, and the Save set button"},"feat.3.alt":{"en":"Personal Records screen: the latest records per exercise"},"watch.dot":{"en":"Show watch screen {n}"},"dose.unit":{"en":"sets / week"},"dose.y":{"en":"Detectable steps of growth"},"dose.few":{"en":"few studies"},"dose.t0.name":{"en":"Below the minimum"},"dose.t0.text":{"en":"Detectable growth started at about 4 weekly sets."},"dose.t1.name":{"en":"Minimum effective dose"},"dose.t1.text":{"en":"Enough for detectable growth."},"dose.t2.name":{"en":"Higher efficiency"},"dose.t3.name":{"en":"Intermediate efficiency"},"dose.t4.name":{"en":"Lower efficiency"},"dose.t5.name":{"en":"Lowest efficiency"},"dose.cost":{"en":"In this range, one more detectable step of growth took about <b>{n}</b> extra weekly sets."},"dose.t6.name":{"en":"Unclear"},"dose.t6.text":{"en":"Too few studies to say. Growth may even be lower."},"st.p10":{"en":"Powerlifter level"},"st.p50":{"en":"Powerlifter median"},"st.p90":{"en":"Top 10% of powerlifters"},"st.p10s":{"en":"10th"},"st.p50s":{"en":"median"},"st.p90s":{"en":"90th"},"st.below":{"en":"Below the first mark. These marks come from competitors, a small and very strong group. Next mark: <b>{next}</b>, <b>{kg} kg</b> more on your estimated max."},"st.at":{"en":"Reached: <b>{level}</b>. Next mark: <b>{next}</b>, <b>{kg} kg</b> more on your estimated max."},"st.top":{"en":"Reached: <b>{level}</b>, the highest mark here."},"st.invalid":{"en":"Enter a body weight, a weight on the bar and 1 to 10 reps."},"img.program":{"en":"shots/en/program.webp"},"img.logging":{"en":"shots/en/logging.webp"},"img.records":{"en":"shots/en/records.webp"},"img.watch1":{"en":"shots/en/watch1.webp"},"img.watch2":{"en":"shots/en/watch2.webp"},"img.watch3":{"en":"shots/en/watch3.webp"},"img.watch4":{"en":"shots/en/watch4.webp"}}};</script>
+<script>window.K={"fixed":true,"lang":"en","str":{"cta.ios.short":{"en":"App Store"},"cta.android.short":{"en":"Google Play"},"demo.last":{"en":"Last time, set {n}: 80 kg × 8 · RIR 2"},"demo.save":{"en":"Save set {n} / 3"},"demo.wSet":{"en":"Set {n} of 3"},"feat.eyebrow":{"en":"What it does"},"feat.h2":{"en":"Know what to do. Log it. See if you are improving."},"feat.tab1":{"en":"Your program"},"feat.tab2":{"en":"In the gym"},"feat.tab3":{"en":"Your progress"},"feat.1.h":{"en":"You know what to do every day"},"feat.1.a":{"en":"You see today's exercises, how many sets and how many reps. If you are new, you start with fewer sets."},"feat.1.b":{"en":"The big lifts come first, while you are fresh. Don't like something? Change the exercises, sets and days."},"feat.1.c":{"en":"Each day shows about how long the workout will take, with rests and warm-up included."},"feat.2.h":{"en":"Made for the gym floor"},"feat.2.a":{"en":"The app suggests how much weight to use next, from your own recent workouts. On machines and cables, note which one you used and the numbers come from that one, because the same number can feel different on another."},"feat.2.b":{"en":"You see your rest time without unlocking the phone. On iPhone (iOS 16.2 or later) it is on the Lock Screen, on Android in a notification, if you allow them."},"feat.2.c":{"en":"For barbell lifts it shows which plates go on each side. It suggests warm-up sets for your first big lift, keeps a note on any set, and lets you undo a deleted set."},"feat.3.h":{"en":"Records that are real"},"feat.3.a":{"en":"Your first log of an exercise is your starting point, not a record. Records count for each exercise, and for each machine you note."},"feat.3.b":{"en":"172 achievements and 100 levels. You get points for your workouts. Extra sets beyond your plan give none."},"feat.3.c":{"en":"Sleep, body weight and waist next to your training. Export your workouts, measurements and records to CSV, JSON or PDF, free."},"feat.1.alt":{"en":"Program screen: the active program with its training days, muscles per day and how long each day takes"},"feat.2.alt":{"en":"Set logging screen for the bench press: last session, today's suggested load and reps, and the Save set button"},"feat.3.alt":{"en":"Personal Records screen: the latest records per exercise"},"watch.dot":{"en":"Show watch screen {n}"},"img.program":{"en":"shots/en/program.webp"},"img.logging":{"en":"shots/en/logging.webp"},"img.records":{"en":"shots/en/records.webp"},"img.watch1":{"en":"shots/en/watch1.webp"},"img.watch2":{"en":"shots/en/watch2.webp"},"img.watch3":{"en":"shots/en/watch3.webp"},"img.watch4":{"en":"shots/en/watch4.webp"}}};</script>
 <script src="v2.js" defer></script>
 </body>
 </html>
